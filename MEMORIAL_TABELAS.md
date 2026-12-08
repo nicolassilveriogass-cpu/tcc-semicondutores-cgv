@@ -8,7 +8,7 @@ Este arquivo registra, para cada tabela e figura de elaboração própria, de on
 
 `brutos\comtrade\`: uma resposta da API por arquivo, nomeada `<reporter>_<fluxo>_<código>_<ano>.csv` (ex.: `USA_M_8542_2019.csv`). São 264 arquivos: 2 reporters x 4 códigos x 30 anos (240) mais 2 x 4 subposições x 3 anos (24). Nunca são editados à mão.
 `brutos\comtrade_partnerAreas.json`: tabela oficial de códigos de parceiro da Comtrade, usada para dar nome aos parceiros (o modo preview devolve `partnerDesc` vazio).
-`brutos\tiva\`: 22 arquivos SDMX da TiVA 2025 (níveis, participações e parceiros).
+`brutos\tiva\`: 24 arquivos SDMX da TiVA 2025 (níveis, participações e parceiros; Malásia acrescentada em 04/12/2026).
 `brutos\usgs\`: tabela de terras raras do USGS transcrita, com `LEIA-ME.txt` da conferência.
 `tratados\`: consolidados (`comtrade_consolidado.csv`, `tiva_consolidado.csv`), as tabelas-base T1 a T4 e `resumo_tabelas.md`. `_antes_correcao_fotovoltaicas\` guarda a T1 gerada antes da exclusão do grupo 8541.4, para registro da diferença.
 `figuras\`: PNG 300 dpi das figuras da monografia.
@@ -55,12 +55,12 @@ Leitura principal (SEMICOND): China de 9,9% (2017) para 4,2% (2024); Taiwan de 1
 Uso na monografia: painel (a) da Figura 1 (séries de China, Taiwan, Coreia do Sul, Malásia, Vietnã e Japão) e Tabela 1 do capítulo 3 (médias pré e pós por origem, setor contra total).
 
 ### T3. TiVA, atividade C26: exportações brutas e valor adicionado
-Arquivo: `tratados\T3_tiva_C26.csv`. Função `t3_tiva`, a partir de `tiva_consolidado.csv` gerado por `tiva_coleta.py`. Coleta em 25/09/2026 17h54; tabela regerada em 28/09 sem mudança de regra.
-Fonte: OCDE, Trade in Value Added, edição 2025 (1995-2022), via SDMX no endpoint `sti-public` (o endpoint `public` devolve erro 500 para esses fluxos). Dataflows `DSD_TIVA_MAINLV@DF_MAINLV` (níveis, US$ milhões) e `DSD_TIVA_MAINSH@DF_MAINSH` (participações, % das exportações brutas). Economias coletadas: CHN, KOR, TWN, USA, JPN, VNM, MEX, BRA e Mundo; atividades total, manufatura (C) e C26; medidas EXGR, EXGR_INT, EXGR_FNL, EXGR_DVA, EXGR_FVA, VALU; participação por destino (EXGR_PSH, EXGR_DVA_PSH) em C26 para CHN, KOR, TWN e USA.
+Arquivo: `tratados\T3_tiva_C26.csv`. Função `t3_tiva`, a partir de `tiva_consolidado.csv` gerado por `tiva_coleta.py`. Coleta em 25/09/2026 17h54; tabela regerada em 28/09 sem mudança de regra; Malásia (MYS) acrescentada em 04/12/2026 19h33 (pedido da revisão pós-banca: a Malásia é a maior origem das importações americanas e faltava na figura), com os mesmos dataflows e filtros.
+Fonte: OCDE, Trade in Value Added, edição 2025 (1995-2022), via SDMX no endpoint `sti-public` (o endpoint `public` devolve erro 500 para esses fluxos). Dataflows `DSD_TIVA_MAINLV@DF_MAINLV` (níveis, US$ milhões) e `DSD_TIVA_MAINSH@DF_MAINSH` (participações, % das exportações brutas). Economias coletadas: CHN, KOR, TWN, USA, JPN, VNM, MEX, MYS, BRA e Mundo; atividades total, manufatura (C) e C26; medidas EXGR, EXGR_INT, EXGR_FNL, EXGR_DVA, EXGR_FVA, VALU; participação por destino (EXGR_PSH, EXGR_DVA_PSH) em C26 para CHN, KOR, TWN e USA.
 Por que C26. É a abertura mais fina em que a TiVA cobre os semicondutores (fabricação de computadores, produtos eletrônicos e ópticos, ISIC rev. 4); não existe C261. Limitação declarada na seção 2.7: os indicadores se referem ao conjunto da eletrônica, no qual os semicondutores são a parte de maior peso para as três economias, mas não a única.
 Por que a edição 2025 e não a 2023 do projeto. É a edição vigente e estende a cobertura até 2022, o que inclui três anos do pós-2018. Registrado como ajuste em relação ao projeto.
-Filtro da T3: C26, contraparte Mundo, 2005-2022, medidas EXGR, EXGR_DVA, EXGR_FVA e EXGR_INT, para CHN, KOR, TWN, USA, VNM e MEX, em níveis e em participações.
-Leitura principal (participação do VA doméstico nas exportações brutas de C26): Taiwan sobe de 53% (2010) para 71% (2022); China e Coreia estáveis em torno de 71-73%; Vietnã e México em torno de 45%, padrão típico de montagem.
+Filtro da T3: C26, contraparte Mundo, 2005-2022, medidas EXGR, EXGR_DVA, EXGR_FVA e EXGR_INT, para CHN, KOR, TWN, USA, VNM, MEX e MYS, em níveis e em participações.
+Leitura principal (participação do VA doméstico nas exportações brutas de C26): Taiwan sobe de 53% (2010) para 71% (2022); China e Coreia estáveis em torno de 71-73%; Vietnã e México em torno de 45%, padrão típico de montagem; Malásia sobe devagar, de 44,1% (2013) para 53,7% (2022), entre a montagem e a fabricação.
 Uso na monografia: Figura 2 do capítulo 3 (seção 3.3.2) e apoio ao 4.1 e 4.2.
 
 ### T4. Índice de Herfindahl-Hirschman das origens das importações dos EUA
@@ -179,3 +179,4 @@ Todas as peças previstas para os capítulos 3 e 4 estão geradas. Novas peças,
 - 04/11/2026 (2ª): Índia incluída na T2 e na Tabela 2; Figura 1 do cap. 3 refeita em três painéis; T6 (IDE greenfield, transcrição do TDR 2026) criada como Tabela 4; nove células da T5 validadas; numeração das tabelas fixada (1 mundial, 2 EUA, 3 China, 4 IDE, 5 terras raras).
 - 09/11/2026: T7 (HHI dos destinos chineses, fecha a Tabela 3), T8 (tabela-síntese, Tabela 5) e Figura 3 (série mundial) criadas; renumeração: IDE vira Tabela 4 (mantida), síntese Tabela 5, terras raras Tabela 6; figuras do cap. 3 passam a 3 (mundo), 4 (EUA), 5 (TiVA). Nenhuma coleta nova.
 - 10/11/2026: grafia 'Singapura' corrigida para 'Cingapura' em tabela_mundial.py, T5, Tabela1_cap3_mundial.csv e Figura 3 (figura5_mundo.py); sem mudança de valores.
+- 04/12/2026: Malásia (MYS) acrescentada à coleta da TiVA (`tiva_coleta.py`, AREAS), à T3 (`tabelas.py`, `t3_tiva`) e à Figura 5 da monografia (`figuras.py`, `fig2`, sétimo estilo de linha); log de acesso registrado às 19h33; sem mudança nos demais valores. Tabela 6 (terras raras) deixou de figurar como tabela na versão final de 09/12: a seção 4.3 foi incorporada à Introdução e às Considerações Finais por sugestão da banca; os dados do USGS seguem citados no texto e o `tabela3_cap4.py` e o csv permanecem no repositório.

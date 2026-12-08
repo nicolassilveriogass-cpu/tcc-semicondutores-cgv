@@ -1,0 +1,169 @@
+MEASURE,Measure,REF_AREA,Reference area,ACTIVITY,Economic activity,COUNTERPART_AREA,Counterpart area,UNIT_MEASURE,TIME_PERIOD,OBS_VALUE,UNIT_MULT
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2013,53.052,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2013,44.057,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2013,62.378,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2014,55.37,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2014,46.774,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2014,65.092,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2016,47.303,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2016,56.798,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2016,64.804,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2015,64.691,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2015,47.763,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2015,56.925,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2010,52.491,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2010,42.209,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2010,61.843,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2011,61.192,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2011,40.006,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2011,51.77,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2012,61.848,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2012,42.994,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2012,52.424,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1998,59.547,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1999,48.803,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1999,35.405,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1999,60.075,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2001,61.193,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2001,38.311,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2001,51.06,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2000,60.974,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2000,38.268,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2000,50.626,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2002,51.772,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2002,39.25,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2002,61.613,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2005,49.704,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2005,36.657,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2005,59.913,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2003,61.168,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2003,36.553,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2003,51.604,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2004,34.964,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2004,49.066,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2004,59.147,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2009,51.985,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2009,38.942,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2009,61.505,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2006,49.115,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2006,36.396,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2006,59.513,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2008,60.645,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2008,38.531,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2008,50.833,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2007,59.585,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2007,36.326,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2007,49.166,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1995,65.628,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1995,43.562,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1995,55.454,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1995,56.438,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1995,44.546,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1995,34.372,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1996,58.725,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1996,36.836,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1996,47.045,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2021,58.341,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2021,51.084,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2021,65.085,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2022,65.841,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2022,53.722,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2022,58.582,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2019,56.344,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2019,49.39,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2019,64.972,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2018,63.959,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2018,46.933,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2018,55.534,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2020,56.474,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2020,49.499,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2020,64.324,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1997,58.678,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1997,36.136,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1997,47.171,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2017,55.835,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2017,46.121,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2017,63.972,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1998,48.696,0
+EXGR_DVA,Domestic value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1998,34.915,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2010,47.509,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2010,38.157,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2010,57.791,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2014,53.226,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2014,44.63,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2014,34.908,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2017,53.879,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2017,44.165,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2017,36.028,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2022,46.278,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2022,41.418,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2022,34.159,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2020,50.501,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2020,43.526,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2020,35.676,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2019,35.028,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2019,43.656,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2019,50.61,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2018,53.067,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2018,36.041,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2018,44.466,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2016,35.196,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2016,43.202,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2016,52.697,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2013,55.943,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2013,46.948,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2013,37.622,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2012,57.006,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2012,47.576,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2012,38.152,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2005,63.343,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2005,50.296,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2005,40.087,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2011,38.808,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2011,48.23,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2011,59.994,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2009,61.058,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2009,48.015,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2009,38.495,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2021,48.916,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2021,41.659,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2021,34.915,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2007,63.674,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2007,50.834,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2007,40.415,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2008,39.355,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2008,49.167,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2008,61.469,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2003,63.447,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2003,48.396,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2003,38.832,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2015,35.309,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2015,43.075,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2015,52.237,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2006,63.604,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2006,50.885,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2006,40.487,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2004,65.036,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2004,40.853,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2004,50.934,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2002,60.75,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2002,48.228,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2002,38.387,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2001,38.807,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2001,48.94,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2001,61.689,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,2000,61.732,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,2000,49.374,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,2000,39.026,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1997,41.322,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1997,52.829,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1997,63.864,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1999,64.595,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1999,51.197,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1999,39.925,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1998,65.085,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1998,40.453,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1998,51.304,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C26,"Manufacture of computer, electronic and optical products",W,World,PT_EXGR,1996,63.164,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,C,Manufacturing,W,World,PT_EXGR,1996,52.955,0
+EXGR_FVA,Foreign value added in gross exports,MYS,Malaysia,_T,Total - All activities,W,World,PT_EXGR,1996,41.275,0

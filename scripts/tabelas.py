@@ -131,7 +131,7 @@ def t3_tiva():
         return []
     saida = []
     for r in csv.DictReader(open(arq, encoding="utf-8")):
-        if r["ACTIVITY"] == "C26" and r["REF_AREA"] in ("CHN", "KOR", "TWN", "USA", "VNM", "MEX") \
+        if r["ACTIVITY"] == "C26" and r["REF_AREA"] in ("CHN", "KOR", "TWN", "USA", "VNM", "MEX", "MYS") \
            and r["COUNTERPART_AREA"] == "W" and r["TIME_PERIOD"] >= "2005" \
            and r["MEASURE"] in ("EXGR", "EXGR_DVA", "EXGR_FVA", "EXGR_INT"):
             saida.append({"economia": r["REF_AREA"], "ano": r["TIME_PERIOD"], "medida": r["MEASURE"],

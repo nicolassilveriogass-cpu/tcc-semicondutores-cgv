@@ -31,7 +31,7 @@ BASE = "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,{df},1.1/{key}?f
 DF_LV = "DSD_TIVA_MAINLV@DF_MAINLV"
 DF_SH = "DSD_TIVA_MAINSH@DF_MAINSH"
 
-AREAS = ["CHN", "KOR", "TWN", "USA", "JPN", "VNM", "MEX", "BRA", "W"]
+AREAS = ["CHN", "KOR", "TWN", "USA", "JPN", "VNM", "MEX", "MYS", "BRA", "W"]
 ATIVIDADES = "_T+C+C26"
 MEDIDAS = "EXGR+EXGR_INT+EXGR_FNL+EXGR_DVA+EXGR_FVA+VALU"
 MEDIDAS_PSH = "EXGR_PSH+EXGR_DVA_PSH"

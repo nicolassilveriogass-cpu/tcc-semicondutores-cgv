@@ -31,6 +31,7 @@ ESTILOS = [
     dict(color="dimgray", ls="-.", marker="D", ms=3),
     dict(color="gray", ls=":", marker="v", ms=3),
     dict(color="black", ls=(0, (1, 1)), marker="x", ms=4),
+    dict(color="gray", ls="--", marker="+", ms=4),
 ]
 
 
@@ -86,7 +87,7 @@ def fig2():
     da atividade C26 (computadores, eletrônicos e ópticos), TiVA 2025, 2005-2022."""
     t3 = [r for r in ler("T3_tiva_C26.csv") if r["medida"] == "EXGR_DVA" and r["tipo"] == "share_%"]
     series = [("China", "CHN"), ("Taiwan", "TWN"), ("Coreia do Sul", "KOR"),
-              ("Vietnã", "VNM"), ("México", "MEX"), ("Estados Unidos", "USA")]
+              ("Vietnã", "VNM"), ("México", "MEX"), ("Malásia", "MYS"), ("Estados Unidos", "USA")]
     fig, a = plt.subplots(figsize=(6.3, 4.2))
     for (rotulo, cod), st in zip(series, ESTILOS):
         pts = sorted((int(r["ano"]), float(r["valor"])) for r in t3 if r["economia"] == cod)
@@ -95,7 +96,7 @@ def fig2():
     a.text(2018.2, 98, "pós-2018", fontsize=8, color="dimgray", va="top")
     a.set_xlim(2005, 2022.3); a.set_ylim(30, 100)
     a.set_ylabel("Valor adicionado doméstico (% das exportações brutas)"); a.set_xlabel("Ano")
-    a.legend(ncol=3, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0), handlelength=2.6, columnspacing=1.2)
+    a.legend(ncol=4, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 1.0), handlelength=2.6, columnspacing=1.2)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "Figura_2.png"), dpi=300)
     plt.close(fig)
